@@ -3,4 +3,4 @@ VoiceBank-DEMAND-16k
 .venv
 secret.txt
 *.pth
-*.wav
+# *.wav
