@@ -2,5 +2,5 @@ libritts_r
 VoiceBank-DEMAND-16k
 .venv
 secret.txt
-*.pth
+*.pth # don't commit large model checkpoints
 # *.wav
